@@ -1,4 +1,4 @@
-<!doctype html><html lang=tr data-edition="viewer"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PİYASA-İSTANBUL V06 · Görüntüleme</title>
+<!doctype html><html lang=tr data-edition="viewer"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PİYASA-İSTANBUL V07 · Görüntüleme</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f1f5fb;color:#122b4b;font:14px/1.45 system-ui,Arial,sans-serif;font-variant-numeric:tabular-nums}header{background:linear-gradient(110deg,#09244e,#0c407c);color:white}main,header>div{max-width:1520px;margin:auto;padding:0 3.6%}header>div,.row,nav,.tabs{display:flex;align-items:center;gap:10px}header>div{min-height:76px}.space{flex:1}strong{font-size:20px;letter-spacing:-.7px}strong span{color:#74c7ff}button,select,input{font:inherit;color:inherit;border:1px solid #d6e1ee;border-radius:9px;background:white;padding:10px 14px;min-width:0}button,select,tr[data-i]{cursor:pointer}button{font-weight:600}button:hover,tr[data-i]:hover{background:#e9f3ff;color:#1057bd}header button{background:#ffffff12;border-color:#ffffff40;color:white}header button:last-child{background:white;color:#103c77}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.8px}h2{font-size:20px;letter-spacing:-.4px}h3{font-size:15px}small,.muted,p{color:#607491}small{display:block;font-size:12px;font-weight:400}main{padding-bottom:50px}.intro{margin:25px 0 17px}nav{display:grid;grid-template-columns:repeat(7,1fr);margin-bottom:20px}nav button{text-align:left;padding:15px 12px;border-radius:13px;font-size:16px;white-space:nowrap}nav small{margin-top:5px}nav button:last-child{background:#dfedff;color:#104e9f;border-color:#bbd6fa}nav button.active,.primary{color:white;background:linear-gradient(120deg,#1452bc,#1576eb);border-color:#1261d5;box-shadow:0 4px 12px #0b62c324}nav .active small{color:#e4f4ff}.panel,dialog{border:1px solid #dce5f1;background:white;border-radius:16px;box-shadow:0 4px 13px #173e7305;overflow:hidden}.layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(375px,1fr);gap:18px;align-items:start}.pad{padding:20px}.tabs{gap:2px;background:#edf3fa;padding:4px;border-radius:10px}.tabs button{background:none;border:0;padding:7px 12px;color:#526887;font-size:13px}.tabs .on{background:white;color:#125ccc;box-shadow:0 1px 5px #263e651c}.tools{margin-top:15px}.tools>*{flex:1;font-size:13px}.tools input{flex:1.35}.scroll{overflow:auto;max-height:66vh}table{width:100%;border-spacing:0;font-size:13px;text-align:right}td,th{padding:13px 12px;border-bottom:1px solid #e6edf6;white-space:nowrap}td:first-child,th:first-child{text-align:left;padding-left:20px}td:last-child,th:last-child{padding-right:20px}th{font-size:12px;color:#536b89;background:#f5f8fc;position:sticky;top:0;z-index:1;font-weight:600}td small{margin-top:2px}.selected{background:#ebf4ff;color:#105bc2;box-shadow:inset 4px 0 #1672eb}.tag{display:inline-block;padding:4px 8px;border-radius:6px;background:#edf2f8;color:#576d89;font-size:12px;font-weight:600}.up{color:#b23547;background:#ffedf0}.down{color:#007660;background:#e1f7f2}.blue{color:#1466ce;background:#e8f3ff}.eyebrow{color:#1a68ce;font-weight:700;font-size:11px;letter-spacing:1.3px;margin-bottom:6px}.chart{display:block;width:100%;margin:12px auto}.line{border-top:1px solid #e0e9f5;margin:18px 0}.bar{display:grid;grid-template-columns:97px 1fr 82px;gap:8px;align-items:center;margin:13px 0;font-size:13px}.bar b{text-align:right}.rail{background:#eff4fa;border-radius:5px}.fill{height:11px;border-radius:5px;background:#87bafa}.mine{background:#1268df}.note{padding:10px 12px;background:#f0f6fe;border-radius:8px;font-size:12px;color:#466384;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(295px,1fr));gap:14px;margin-top:16px}.grid button{align-self:start;text-align:left;padding:16px}.grid .chart{margin-bottom:0}dialog{width:min(520px,95vw);padding:24px;max-height:90vh;overflow:auto;color:inherit}dialog::backdrop{background:#08214688}dialog p,dialog label{display:block;margin:16px 0}dialog select,dialog input{width:100%;margin-top:6px}dialog button{margin-top:10px}.wrap{flex-wrap:wrap}.foot{margin-top:16px}#pages{display:none}.close{margin:0;padding:4px 11px}.link{padding:0;border:0;color:#1261c9;font-size:13px}.scroll::-webkit-scrollbar{width:7px;height:7px}.scroll::-webkit-scrollbar-thumb{background:#c9d9ec;border-radius:5px}
 @media(max-width:1100px){main,header>div{padding-left:2%;padding-right:2%}nav{grid-template-columns:repeat(4,1fr)}.layout{grid-template-columns:minmax(0,1.4fr) minmax(330px,1fr)}.pad{padding:15px}td,th{padding:12px 8px}}
@@ -168,14 +168,32 @@ function comp(i,t=k){return firms.map((n,j)=>{let r=rec(j,i,t);return {j,n,r,u:i
 function groups(i,t=k){let g={};for(let a of comp(i,t))if(a.v!=null)(g[a.u]??=[]).push(a);return Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([u,a])=>[u,a.sort((x,y)=>x.v-y.v)])}
 function observedIndices(v){let out=[];v.forEach((x,i)=>{if(Number.isFinite(x))out.push(i)});return out}
 function observedPairs(v,draw){let last=-1;v.forEach((x,i)=>{if(!Number.isFinite(x))return;if(last>=0)draw(last,i);last=i})}
+// Grafik ekseni yalnızca gerçek, geçerli gözlemlerden oluşturulur.
+function compactPlot(d){
+ const keep=d.ts.map((_,p)=>p).filter(p=>d.lines.some(b=>Number.isFinite(b.values[p])));
+ return {...d,ts:keep.map(p=>d.ts[p]),lines:d.lines.map(b=>({...b,values:keep.map(p=>b.values[p])}))}
+}
 function chart(vals,labs,w=430,h=190){
-let a=vals.filter(x=>x!=null);if(!a.length)return '<p class=note>Bu görünümde fiyat verisi yok.</p>';
-let lo=Math.min(...a),hi=Math.max(...a),pad=Math.max((hi-lo)*.32,hi*.04),y=v=>37+(h-78)*(hi+pad-v)/(hi-lo+pad*2),x=i=>vals.length==1?w/2:48+(w-96)*i/(vals.length-1),s='<svg class=chart viewBox="0 0 '+w+' '+h+'">',step=Math.ceil(vals.length/(w/85));
-for(let i=0;i<4;i++)s+='<path stroke="#d9e5f4" stroke-dasharray="4 4" d="M10 '+(30+i*(h-68)/3)+'h'+(w-20)+'"/>';
-observedPairs(vals,(a,i)=>{let p=vals[a],v=vals[i];s+='<path fill="#e4f1ff" d="M'+x(a)+' '+(h-32)+'V'+y(p)+' L'+x(i)+' '+y(v)+' V'+(h-32)+'Z"/><path stroke="#156ee5" stroke-width="3" d="M'+x(a)+' '+y(p)+' L'+x(i)+' '+y(v)+'"/>'});
-vals.forEach((v,i)=>{let show=i==vals.length-1||i%step==0&&i<=vals.length-1-step;if(show)s+='<text text-anchor="middle" fill="#516985" font-size="'+(labs[i].length>8?11:12)+'" x="'+x(i)+'" y="'+(h-10)+'">'+labs[i]+'</text>';if(v!=null)s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="5" fill="#116ce0" stroke="white" stroke-width="2"><title>'+labs[i]+' · '+fmt(v)+' TL</title></circle>'+(show?'<text font-size="14" text-anchor="middle" font-weight="600" fill="#114783" x="'+x(i)+'" y="'+(y(v)-14)+'">'+fmt(v)+'</text>':'')});return s+'</svg>'}
+ const keep=observedIndices(vals);
+ if(!keep.length)return '<p class=note>Bu görünümde fiyat verisi yok.</p>';
+ labs=keep.map(i=>labs[i]);vals=keep.map(i=>vals[i]);
+ let lo=Math.min(...vals),hi=Math.max(...vals),pad=Math.max((hi-lo)*.32,Math.abs(hi)*.04,.01);
+ const edge=36,dx=(w-2*edge)/Math.max(1,vals.length-1),dateFont=10,rows=Math.max(1,Math.ceil(62/Math.max(1,dx))),extra=(rows-1)*13;
+ const bottom=h-32, y=v=>37+(h-78)*(hi+pad-v)/(hi-lo+pad*2),x=i=>vals.length===1?w/2:edge+(w-2*edge)*i/(vals.length-1);
+ let s='<svg class=chart viewBox="0 0 '+w+' '+(h+extra)+'" role="img" aria-label="Fiyat geçmişi">';
+ for(let i=0;i<4;i++)s+='<path stroke="#d9e5f4" stroke-dasharray="4 4" d="M10 '+(30+i*(h-68)/3)+'h'+(w-20)+'"/>';
+ observedPairs(vals,(a,i)=>{let p=vals[a],v=vals[i];s+='<path fill="#e4f1ff" d="M'+x(a)+' '+bottom+'V'+y(p)+' L'+x(i)+' '+y(v)+' V'+bottom+'Z"/><path stroke="#156ee5" stroke-width="3" d="M'+x(a)+' '+y(p)+' L'+x(i)+' '+y(v)+'"/>'});
+ vals.forEach((v,i)=>{
+   const xx=x(i), yy=y(v), labelY=h-10+(i%rows)*13;
+   s+='<text class="chart-date" text-anchor="middle" fill="#516985" font-size="'+dateFont+'" x="'+xx+'" y="'+labelY+'">'+esc(labs[i])+'</text>';
+   s+='<circle cx="'+xx+'" cy="'+yy+'" r="5" fill="#116ce0" stroke="white" stroke-width="2"><title>'+esc(labs[i])+' · '+fmt(v)+' TL</title></circle>';
+   const labelStep=Math.max(1,Math.ceil(52/Math.max(1,dx)));
+   if(i%labelStep===0 || i===vals.length-1&&i%labelStep!==1)s+='<text font-size="'+(dx<65?11:13)+'" text-anchor="middle" font-weight="600" fill="#114783" x="'+xx+'" y="'+(yy-13)+'">'+fmt(v)+'</text>';
+ });
+ return s+'</svg>'
+}
 function spark(j,i,u,t){
- const ts=periods(TOTAL).filter(p=>p<=t),vs=ts.map(p=>{const r=rec(j,i,p);return info(r)[0]===u?valid(r,1):null}),known=vs.filter(v=>v!=null);
+ let ts=periods(TOTAL).filter(p=>p<=t),vs=ts.map(p=>{const r=rec(j,i,p);return info(r)[0]===u?valid(r,1):null});const keep=observedIndices(vs);ts=keep.map(p=>ts[p]);vs=keep.map(p=>vs[p]);const known=vs;
  if(!known.length)return '<span class=sparkempty>—</span>';
  let lo=Math.min(...known),hi=Math.max(...known),p=Math.max((hi-lo)*.18,hi*.012,.001),x=i=>vs.length===1?60:4+112*i/(vs.length-1),y=v=>4+24*(hi+p-v)/(hi-lo+2*p),d=known.at(-1)-known[0],c=known.length<2?'#8495ab':Math.abs(d)<1e-10?'#1064ce':d>0?'#bd2029':'#10753f',path='',dots='';
  const title=ts.map((p,i)=>label(p)+': '+fmt(vs[i])+(vs[i]==null?'':' TL/'+u)).join(' | ');
@@ -230,7 +248,7 @@ function datasets(i){
  let result=[...groups].map(([u,m])=>({u,ts,lines:[...m.values()]})).sort((a,b)=>b.lines.length-a.lines.length);datasetCache.set(i,result);return result
 }
 function plot(ctx,d,x0,y0,w,h,print=false){
- const {ts,lines}=d,all=lines.flatMap(b=>b.values).filter(v=>v!=null),lo=Math.min(...all),hi=Math.max(...all),pad=Math.max((hi-lo)*.12,hi*.025,.01),floor=Math.max(0,lo-pad),ceil=hi+pad;
+ const {ts,lines}=compactPlot(d),all=lines.flatMap(b=>b.values).filter(Number.isFinite);if(!all.length)return;const lo=Math.min(...all),hi=Math.max(...all),pad=Math.max((hi-lo)*.12,hi*.025,.01),floor=Math.max(0,lo-pad),ceil=hi+pad;
  let fs=print?(w<205?10:w<360?12:15):w<450?11:14,left=x0+fs*(w<205?2.6:4.4),right=x0+w-fs*.7,top=y0+fs*.8,bottom=y0+h-fs*1.8,
  X=p=>left+(right-left)*(.095+.81*(ts.length==1?.5:p/(ts.length-1))),Y=v=>bottom-(bottom-top)*(v-floor)/(ceil-floor);
  function txt(s,x,y,a,max,color='#506889',bold=false){ctx.font=(bold?'bold ':'')+fs+'px Arial';ctx.textAlign=a;ctx.fillStyle=color;ctx.fillText(s,x,y,max)}
@@ -610,7 +628,7 @@ function reportDateIndices(ts,available,fs){
  for(let i=0;i<count;i++)indices.add(Math.round(i*(ts.length-1)/(count-1)));return indices;
 }
 function pdfLinePlot(ctx,ts,values,x,y,w,h,style,fs){
- let known=values.filter(v=>v!=null&&Number.isFinite(v));
+ const keep=observedIndices(values);ts=keep.map(t=>ts[t]);values=keep.map(t=>values[t]);let known=values;
  if(!known.length){reportText(ctx,'Veri yok',x+w/2,y+h/2,fs,pdfMuted,false,'center',w);return}
  let lo=Math.min(...known),hi=Math.max(...known),pad=Math.max((hi-lo)*.22,hi*.022,.01),bottom=y+h-fs*1.55,top=y+fs*1.25;
  if(bottom<=top)bottom=top+1;
@@ -690,7 +708,7 @@ function draw(j,ids,n,page,total,spec=paperSpec(),title='',includeSvg=false){
  return ctx.finish();
 }
 function pdfMultiPlot(ctx,d,x,y,w,h,fs){
- let {ts,lines}=d,vals=lines.flatMap(b=>b.values).filter(v=>v!=null&&Number.isFinite(v));if(!vals.length)return;
+ let {ts,lines}=compactPlot(d),vals=lines.flatMap(b=>b.values).filter(Number.isFinite);if(!vals.length)return;
  let lo=Math.min(...vals),hi=Math.max(...vals),pad=Math.max((hi-lo)*.12,hi*.025,.01),min=Math.max(0,lo-pad),max=hi+pad;
  let axis=Math.min(w*.23,fs*3.9),edge=Math.min(w*.12,fs*1.9),left=x+axis,right=x+w-edge,top=y+fs*.55,bottom=Math.max(top+1,y+h-fs*1.4),X=t=>ts.length===1?(left+right)/2:left+(right-left)*t/(ts.length-1),Y=v=>bottom-(bottom-top)*(v-min)/(max-min);
  let show=reportDateIndices(ts,right-left,fs),maxDate=Math.min(w*.36,Math.max(17,(right-left)/Math.max(1,show.size-1)*.95));
